@@ -1,0 +1,46 @@
+name: CI · testes + relatório
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependências
+        run: pip install -r requirements.txt nbconvert ipykernel
+
+      - name: Testes (pytest)
+        run: pytest -q
+
+      - name: Pipeline ETL + KPIs
+        run: python -m src.pipeline
+
+      - name: Executar notebook de análise
+        run: jupyter nbconvert --to notebook --execute --inplace notebooks/analise_custos.ipynb
+
+      - name: Publicar notebook executado e relatórios
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add notebooks/analise_custos.ipynb
+          git add -f reports/*.csv reports/qualidade.json
+          git diff --cached --quiet || git commit -m "chore: atualiza notebook e relatórios [skip ci]"
+          git push
