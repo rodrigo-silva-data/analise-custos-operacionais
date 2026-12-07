@@ -1,0 +1,26 @@
+regional;data_lancamento;data_vencimento;numero_nf;fornecedor;categoria;natureza;valor;status_pagamento
+MG;2026-11-11;30/11/2026;12652;Rede Abastece Bem;Combustível;Variável;419,70;Pago
+  co ;10/07/2026;11/08/2026;11741;FibraMax;Internet / Telefonia;Fixo;281,21;Pago
+SP;2026-11-21;23/12/2026;12607;Diversos;Outros;Variável;299,59;Pago
+CO;23-06-2026;26/07/2026;11456;Brilho Facilities;LIMPEZA / CONSERVAÇÃO;Fixo;1627,07;Pago
+MG;03-09-2026;21/09/2026;12165;  galpões logísticos sa ;Aluguel;Fixo;4995,73;Pago
+SP;11-01-2026;03/02/2026;10103;Diversos;Outros;Variável;313,14;Pago
+SP;11-02-2026;04/03/2026;10355;Diversos;Outros;Variável;410,66;Pendente
+CO;2026-03-11;27/03/2026;10683;BRILHO FACILITIES;Limpeza / Conservação;Fixo;1231,57;Pago
+SP;2026-12-04;17/12/2026;12860;FibraMax;Internet / Telefonia;Fixo;329,05;Pago
+CO;08-01-2026;11/02/2026;10189;  polar serviços técnicos ;  terceirizados - manutenção ;Variável;3569,19;Pendente
+MG;03/09/2026;27/09/2026;12120;Secretaria da Fazenda;Impostos / Taxas;Variável;202,47;Pago
+SP;13-06-2026;14/07/2026;11322;Auto Posto Avenida;Combustível;Variável;360,87;Pago
+MG;27-11-2026;20/12/2026;12655;Fixa Parafusos;  material / insumos ;Variável;948,50;Pago
+  mg ;2026-03-26;22/04/2026;10613;Brilho Facilities;LIMPEZA / CONSERVAÇÃO;Fixo;1657,67;Pago
+CO;21-12-2026;12/01/2027;12955;Diversos;OUTROS;Variável;30,00;Pago
+SP;19-02-2026;23/03/2026;10322;  diversos ;OUTROS;Variável;732,33;Pago
+MG;03/09/2026;03/10/2026;12128;Rede Abastece Bem;Combustível;Variável;361,74;Pago
+MG;22-04-2026;13/05/2026;10846;Limpa Tudo Serviços;Limpeza / Conservação;Fixo;1394,87;Pendente
+MG;2026-12-26;03/01/2027;12919;Limpa Tudo Serviços;Limpeza / Conservação;Fixo;1491,87;Pago
+CO;2026-05-15;07/06/2026;11211;Saneamento Municipal;Água;Fixo;348,32;Pago
+SP;03/02/2026;25/02/2026;10333;Prefeitura Municipal;Impostos / Taxas;Variável;381,56;Pago
+SP;2026-05-25;04/06/2026;11092;POLAR SERVIÇOS TÉCNICOS;  terceirizados - manutenção ;Variável;3536,08;Pago
+  mg ;12/11/2026;02/12/2026;12628;TecClima Assistência;Terceirizados - Manutenção;Variável;2808,31;Pago
+SP;11-11-2026;06/12/2026;12603;Fixa Parafusos;Material / Insumos;Variável;708,05;Pago
+SP;2026-09-10;15/09/2026;12004;Frio Norte Manutenção;Terceirizados - Manutenção;Variável;30,00;Pago
