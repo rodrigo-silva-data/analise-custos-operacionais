@@ -1,6 +1,6 @@
 # Análise de Custos Operacionais · ETL + Data Warehouse + KPIs
 
-[![CI](https://github.com/rodrigo-silva-ops/analise-custos-operacionais/actions/workflows/ci.yml/badge.svg)](https://github.com/rodrigo-silva-ops/analise-custos-operacionais/actions/workflows/ci.yml)
+[![CI](https://github.com/rodrigo-silva-data/analise-custos-operacionais/actions/workflows/ci.yml/badge.svg)](https://github.com/rodrigo-silva-data/analise-custos-operacionais/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-ETL-150458?logo=pandas&logoColor=white)
 ![DuckDB](https://img.shields.io/badge/DuckDB-SQL%20OLAP-FFF000?logo=duckdb&logoColor=black)
@@ -8,7 +8,7 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-análise-F37626?logo=jupyter&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-Pipeline de dados ponta a ponta para responder **onde está o gasto da operação, como ele evolui e o que precisa de revisão gerencial**. É a versão aberta, com **dados sintéticos**, da lógica que uso no [Cockpit Financeiro](https://github.com/rodrigo-silva-ops/cockpit-financeiro) das regionais.
+Pipeline de dados ponta a ponta para responder **onde está o gasto da operação, como ele evolui e o que precisa de revisão gerencial**. É a versão aberta, com **dados sintéticos**, da lógica que uso no [Cockpit Financeiro](https://github.com/rodrigo-silva-data/cockpit-financeiro) das regionais.
 
 📓 **[Ver o notebook de análise com gráficos](notebooks/analise_custos.ipynb)**, executado automaticamente pelo GitHub Actions a cada push.
 
@@ -94,7 +94,7 @@ erDiagram
 
 ## Como rodar
 ```bash
-git clone https://github.com/rodrigo-silva-ops/analise-custos-operacionais.git
+git clone https://github.com/rodrigo-silva-data/analise-custos-operacionais.git
 cd analise-custos-operacionais
 pip install -r requirements.txt
 python -m src.pipeline      # gera dados, roda ETL, monta o DuckDB e exporta KPIs em reports/
